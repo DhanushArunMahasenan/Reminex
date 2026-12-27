@@ -1,2 +1,15 @@
 # Reminex
-iOS app for people with Alzheimer's that prompts memory recall using video clip animations and photo identification questions. This project uses Core ML and Vision.
+
+An iOS app for people with Alzheimer's that prompts memory recall with short clips and photo identification questions. Inspired by my grandfather.
+
+*Previously on the Apple App Store.*
+
+## Features
+- Memory-recall prompts using short video clips and photo identification questions
+- On-device image classification with a custom-trained Core ML model and Apple's Vision framework
+
+## Tech
+SwiftUI, UIKit, Core ML, Vision, AVFoundation
+
+## Run it
+Open `Reminex.xcodeproj` in Xcode and run on an iPhone or the simulator.
