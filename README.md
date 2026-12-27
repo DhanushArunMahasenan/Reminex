@@ -20,4 +20,5 @@ https://github.com/user-attachments/assets/a6d4559f-fdcd-4fae-81c0-0033a6691f19
 
 ## App Store 
 
-![Uploading ReminexAppStore.PNG…]()
+<img width="590" height="1278" alt="ReminexAppStore" src="https://github.com/user-attachments/assets/cf5767e2-f32c-4fa3-937e-965d68f76511" />
+
